@@ -1,1 +1,5 @@
-![](https://github.com/daicx/video-play/blob/master/images/d1%20(1).jpg)Welcome to the video-play wiki!
+![](https://github.com/daicx/video-play/blob/master/images/d1%20(1).jpg)
+![](https://github.com/daicx/video-play/blob/master/images/d1%20(2).jpg)
+![](https://github.com/daicx/video-play/blob/master/images/d1%20(3).jpg)
+![](https://github.com/daicx/video-play/blob/master/images/d1%20(4).jpg)
+![](https://github.com/daicx/video-play/blob/master/images/d1%20(5).jpg)
